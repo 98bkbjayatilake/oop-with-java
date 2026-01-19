@@ -1,0 +1,32 @@
+# IDE - IntelliJ IDEA
+**/.idea/
+**/*.iws
+**/*.iml
+**/*.ipr
+**/out/
+
+# Java / Maven
+**/target/
+**/*.class
+**/*.jar
+**/*.war
+**/*.ear
+**/*.log
+
+# Logs
+**/logs/
+**/*.log
+
+# Operating System
+**/.DS_Store
+**/Thumbs.db
+**/*~
+
+# Temporary files
+**/tmp/
+**/temp/
+**/*.tmp
+**/*.bak
+**/*.swp
+**/*.swo
+
